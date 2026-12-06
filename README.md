@@ -92,6 +92,48 @@ Selected independent variables:
 - Increased model complexity does not necessarily improve prediction accuracy.
 - Feature selection should be based on measurable performance.
 
+## Execution Environment & Portability
+
+The notebooks were developed and executed in a local Windows environment using Python and Jupyter Notebook.
+
+The original input and output directory paths have been retained to preserve the project implementation and execution evidence.
+
+Users intending to execute the notebooks in a different environment may need to configure the file paths and install the required Python dependencies.
+
+This repository is primarily maintained as a professional project portfolio to demonstrate technical implementation, analytical capabilities, methodology and model evaluation.
+
+For execution assistance, technical discussions, collaboration or source code usage permissions, please contact the author through GitHub.
+## Dataset & Data Source
+
+The historical Bitcoin price dataset used in this project was obtained from Kaggle.
+
+- **Source:** Kaggle
+- **Dataset file:** bitcoin_price_hist.csv
+- **Historical period:** 28 April 2013 – 31 July 2017
+- **Total records:** 1,556
+- **Original variables:** 7
+- **Data frequency:** Daily
+- **Currency:** USD
+
+### Dataset Attributes
+
+| Attribute | Description |
+|---|---|
+| Date | Historical observation date |
+| Open | Opening price |
+| High | Highest price |
+| Low | Lowest price |
+| Close | Closing price |
+| Volume | Trading volume |
+| Market Cap | Market capitalization |
+
+### Data Ownership & Attribution
+
+The original dataset remains subject to its respective ownership and licensing terms. The author does not claim ownership of the original dataset.
+
+The dataset has been used for educational, research and professional portfolio demonstration purposes.
+
+The author's copyright notice applies to the author's own code, analytical implementation and documentation, not to third-party datasets or libraries.
 ## Disclaimer
 
 This project is intended for educational, research and professional portfolio demonstration purposes. It does not constitute financial, investment or trading advice.
